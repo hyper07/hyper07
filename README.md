@@ -14,7 +14,10 @@ Iâ€™ve spent 15+ years building software and leading engineering teams. Today Iâ
 I built Open-NSLS so staff can search more than a decade of email, documents, and conversations. It combines keyword and vector search, reranks the retrieved passages, and cites the original records so staff can verify each answer.
 
 **Document review at NSLS**  
-I automated document intake and added an LLM review step. Turnaround fell from **61 hours to 3.7 hours**. Before releasing changes, I use Braintrust to compare prompts and models against a regression dataset.
+I automated document intake and added an LLM review step. Turnaround fell from **61 hours to 3.7 hours**.
+
+**Development and testing**  
+I use custom skills to write code and unit tests. For QA, I use Playwright with an MCP server to run browser tests against real user workflows.
 
 ## Systems and database architecture
 
